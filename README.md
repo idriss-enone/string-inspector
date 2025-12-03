@@ -1,4 +1,4 @@
-# String Inpector — includes() & slice()
+# String Inspector — includes() & slice()
 
 Ce projet est un petit script JavaScript éducatif conçu pour apprendre et pratiquer deux méthodes essentielles des chaînes de caractères : **includes()** et **slice()**.
 Il s'exécute dans la console et montre plusieurs exemples commentés.
